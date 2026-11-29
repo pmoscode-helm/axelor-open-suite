@@ -2,6 +2,9 @@
 ![Version: 7.2.58](https://img.shields.io/badge/Version-7.2.58-informational?style=flat-square)
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/axelor-open-suite)](https://artifacthub.io/packages/search?repo=axelor-open-suite)
 
+> [!IMPORTANT]
+> This repo won't be maintained anymore. I'm not using this software anymore. I moved to other projects.
+
 Open source ERP and BPM platform.
 
 The postgresql dependency is using the "bitnamilegacy/postgresql" repository now!
